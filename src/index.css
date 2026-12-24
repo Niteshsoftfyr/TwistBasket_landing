@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  body {
+    background-color: #fffdf5;
+    color: #081c44;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #ff6200;
+    color: #ffffff;
+  }
+}
+
+.phone-frame {
+  position: relative;
+  border-radius: 2.6rem;
+  background: #081c44;
+  padding: 10px;
+  box-shadow: 0 30px 70px -25px rgba(8, 28, 68, 0.45),
+    0 0 0 1px rgba(255, 255, 255, 0.08) inset;
+}
+
+.phone-screen {
+  border-radius: 2rem;
+  overflow: hidden;
+  background: #ffffff;
+  aspect-ratio: 9 / 16;
+}
+
+.grid-pattern {
+  background-image: radial-gradient(rgba(8, 28, 68, 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
